@@ -8,5 +8,5 @@
 ## 🛳 Deployment
 
 <ul> 
-    <li><a href=''>Chrome extensions</a></li>
+    <li><a href='https://github.com/tkhwang/readable/wiki/Chrome-extensions'>Chrome extensions</a></li>
 </ul>
