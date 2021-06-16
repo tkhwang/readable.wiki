@@ -8,5 +8,5 @@
 ## 🛳 deployment
 
 <ul> 
-    <li><a href=''>Chrome Extensions</a></li>
+    <li><a href=''>Chrome extensions</a></li>
 </ul>
