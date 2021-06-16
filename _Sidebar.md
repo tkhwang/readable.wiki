@@ -1,3 +1,9 @@
+## 🤝 Rules
+
+<ul> 
+    <li><a href=''>GitHub</a></li>
+</ul>
+
 ## 💡 Planning and Design
 
 <ul> 
