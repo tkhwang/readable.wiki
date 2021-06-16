@@ -1,7 +1,7 @@
 ## 🤝 Rules
 
 <ul> 
-    <li><a href=''>GitHub</a></li>
+    <li><a href='https://github.com/tkhwang/readable/wiki/GitHub'>GitHub</a></li>
 </ul>
 
 ## 💡 Planning and Design
