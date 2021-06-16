@@ -8,5 +8,5 @@
 ## 🛳 deployment
 
 <ul> 
-    <li><a href=''>Reference service</a>Chrome Extensions</li>
+    <li><a href=''>Chrome Extensions</a></li>
 </ul>
