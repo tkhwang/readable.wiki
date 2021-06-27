@@ -14,5 +14,6 @@
 ## 🛳 Deployment
 
 <ul> 
+    <li><a href='https://github.com/tkhwang/readable/wiki/Backend'>Backend</a></li>
     <li><a href='https://github.com/tkhwang/readable/wiki/Chrome-extensions'>Chrome extensions</a></li>
 </ul>
