@@ -1,4 +1,14 @@
-## heroku
+
+## Database
+
+### MongoDB
+
+* https://nartc.me/blog/nestjs-typegoose
+
+
+## Deployment
+
+#### heroku
 
 * GraphQL port
     - local : `7000`
