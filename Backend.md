@@ -3,7 +3,11 @@
 
 ### MongoDB
 
-* https://nartc.me/blog/nestjs-typegoose
+* Basic
+    - https://docs.nestjs.com/techniques/mongodb
+    - https://github.com/kpfromer/nestjs-typegoose
+* Reference
+    - https://nartc.me/blog/nestjs-typegoose
 
 
 ## Deployment
