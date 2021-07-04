@@ -3,6 +3,7 @@
 
 ### MongoDB
 
+* heroku 에서 mongoose version 이 `5.10.18` 까지만 지원됨.
 * Basic
     - https://docs.nestjs.com/techniques/mongodb
     - https://github.com/kpfromer/nestjs-typegoose
